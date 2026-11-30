@@ -1,5 +1,11 @@
 # outline-audit
 
+> **Superseded by [`headingmap`](https://github.com/Wsh7Ash/headingmap).**
+> This repository is a duplicate of the same nine-rule HTML/Markdown heading
+> outline auditor published two days earlier, with the same semantic
+> fingerprint. It is kept for history only. Fixes and new work happen in
+> `headingmap`, which has the fuller README, fixtures and results.
+
 ## HTML and Markdown heading outline auditor with nine validation rules
 
 A document's heading outline is the backbone of screen-reader navigation and skim-reading; when headings skip levels, nest too deeply, or duplicate labels, the structure silently breaks. **outline-audit** parses HTML and Markdown files, extracts the heading tree, and applies nine rules to produce a nested outline with severity-ranked findings.
